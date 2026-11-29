@@ -1,0 +1,19 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# OSが作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタが作るファイル
+.idea/
+*.swp
+
+# AIツールの個人用の設定
+.claude/settings.local.json

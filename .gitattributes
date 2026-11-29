@@ -1,0 +1,10 @@
+# テキストファイルの改行コードを LF にそろえる
+* text=auto eol=lf
+
+# バイナリファイル（改行コードを変換しない）
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
