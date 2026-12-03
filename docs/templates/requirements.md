@@ -1,6 +1,6 @@
 ---
 issue: <Issue番号>
-status: draft # draft / requirements-approved / design-approved / in-progress / done
+status: requirements-approved # このPRがマージされたときの状態：requirements-approved / design-approved / in-progress / done
 approver: <承認者のGitHubアカウント>
 ---
 
